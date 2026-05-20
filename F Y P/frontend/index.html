@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.N.U.B.I.S AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Glow -->
+  <div class="bg-glow"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-circle">A</div>
+
+      <div>
+        <h1>A.N.U.B.I.S AI</h1>
+        <p>Artificial Neural Unified Binary Intelligence System</p>
+      </div>
+    </div>
+
+    <div class="status">
+      <span class="dot"></span>
+      SYSTEM ONLINE
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="main-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+      <h3>AI MODES</h3>
+
+      <button type="button" class="mode-btn active">🧠 General</button>
+      <button type="button" class="mode-btn">💻 Coding</button>
+      <button type="button" class="mode-btn">🔬 Research</button>
+      <button type="button" class="mode-btn">📚 Study</button>
+      <button type="button" class="mode-btn">🎨 Creative</button>
+
+      <div class="divider"></div>
+
+      <h3>QUICK ACTIONS</h3>
+
+      <button type="button" class="quick-btn">What can you do?</button>
+      <button type="button" class="quick-btn">Explain AI</button>
+      <button type="button" class="quick-btn">Write Python code</button>
+      <button type="button" class="quick-btn">Research topic</button>
+
+    </aside>
+
+    <!-- Chat Section -->
+    <section class="chat-section">
+
+      <!-- Hero -->
+      <div class="hero" id="heroScreen">
+        <h2>WELCOME, SIR.</h2>
+
+        <p>
+          I am A.N.U.B.I.S AI — your intelligent assistant.
+          Ask me anything related to coding, research,
+          automation, AI, studies, or productivity.
+        </p>
+      </div>
+
+      <!-- Chat Area -->
+      <div class="chat-area" id="chatArea"></div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+
+        <button type="button" class="voice-btn" id="voiceBtn">
+          🎙️
+        </button>
+
+        <textarea id="chatInput" aria-label="Chat input" placeholder="Type a message..." rows="1"></textarea>
+        <button type="button" id="sendBtn" class="send-btn">Send</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
